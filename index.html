@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f8f6f1" />
+  <title>Вкусно — рецепты на каждый день</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Вкусно — на главную"><span class="brand-mark">в.</span><span>вкусно</span></a>
+    <nav><a class="nav-link active" href="#home">Рецепты</a><a class="nav-link" href="#saved" id="savedLink">Избранное <span id="savedCount">0</span></a></nav>
+    <button class="profile" aria-label="Профиль">А</button>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy"><span class="eyebrow">Вдохновение на кухне</span><h1>Что сегодня<br><em>приготовим?</em></h1><p>Простые идеи, которые превращают обычный день во вкусный.</p>
+        <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Найти блюдо или ингредиент" autocomplete="off" /><kbd>⌘ K</kbd></label>
+      </div>
+      <div class="hero-art" aria-label="Фотография свежего блюда"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85" alt="Свежий боул с овощами и зеленью" /><span class="art-note">вкусно<br>и просто</span></div>
+    </section>
+    <section class="content">
+      <div class="section-head"><div><span class="eyebrow">Выбирай настроение</span><h2>Популярные рецепты</h2></div><button id="sortBtn" class="sort-button">Сначала быстрые <span>↕</span></button></div>
+      <div class="filters" id="filters"></div>
+      <div class="results-line"><span id="resultCount"></span><button id="clearBtn" class="clear-button">Сбросить фильтры</button></div>
+      <div class="recipe-grid" id="recipeGrid"></div>
+      <div id="empty" class="empty" hidden><span>🍋</span><h3>Ничего не нашлось</h3><p>Попробуй изменить запрос или фильтр.</p></div>
+    </section>
+    <footer><span class="brand-mark small">в.</span><span>Готовь с удовольствием.</span><span class="footer-right">Собрано с аппетитом ♡</span></footer>
+  </main>
+  <dialog id="recipeDialog"><button class="close" aria-label="Закрыть">×</button><div id="dialogContent"></div></dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
